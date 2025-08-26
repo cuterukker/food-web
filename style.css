@@ -1,0 +1,130 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@400;600;700&display=swap');
+
+/* Carousel Images */
+.carousel-item img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 300px;
+  }
+}
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #121212;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  font-weight: 600;
+}
+.navbar-brand {
+  font-family: 'Merriweather', serif;
+}
+.nav-link:hover {
+  color: #ffc107 !important;
+  transition: 0.3s;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom right, rgba(0,0,0,0.6), rgba(18,18,18,0.9));
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Focus Boxes */
+.focus-box {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.focus-box img {
+  border-radius: 8px;
+}
+.focus-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(255,193,7,0.3);
+}
+.focus-box h5::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #ffc107;
+  margin-top: 5px;
+  border-radius: 2px;
+}
+
+/* Testimonials */
+.testimonial-card {
+  background-color: #750e0e;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+.testimonial-card p {
+  font-style: italic;
+}
+.testimonial-card .fa-quote-left {
+  color: #ffc107;
+}
+
+/* Buttons */
+.btn-warning {
+  background-color: #ffc107;
+  border: none;
+  font-weight: 600;
+}
+.btn-warning:hover {
+  background-color: #e0a800;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+footer a:hover {
+  color: #fff !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .focus-box {
+    margin-bottom: 20px;
+  }
+}
